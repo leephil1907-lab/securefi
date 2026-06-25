@@ -1,0 +1,6 @@
+{
+  "name": "Secure.Fi",
+  "description": "A premium Web3 wallet protection and recovery platform featuring real-time monitoring, security scans, and coverage plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
